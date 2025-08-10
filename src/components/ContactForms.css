@@ -1,0 +1,335 @@
+/* .back {
+    background-color: rgba(255,255,255,0.5);
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    background-image: url('tct2.png');
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+    filter: brightness(110%)  ; 
+    width: 100%;
+    position: relative;
+    height: 1000px;
+  }
+  .back::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    filter: brightness(70%); 
+    background-color: rgba(0,0,0,0.5);
+    z-index: 1; 
+  }
+  .back > * {
+    z-index: 2; 
+    
+    
+  }
+
+  .contoverlay {
+    background-color: none;
+  padding: 10px;
+  }
+  .contoverlay h2 {
+    text-shadow:2px 2px black;
+  }
+  .lay p{
+    text-align: justify;
+    Color:rgb(250, 254, 254);
+    font-size: 130%;
+    font-weight: 400;
+    line-height: 1.8;
+    font-family: 'poppins',sans-serif;
+  }
+  .container {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    transform:translateX(10%);
+    padding: 10px;
+}
+.Contact {
+    width:100%;
+    height:30vh;
+    filter: brightness(50%);
+  }
+
+  form {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    width: 100%;
+    
+    font-size: 16px;
+    input {
+        background-color: black;
+    width: 100%;
+    height: 35px;
+    padding: 7px;
+    outline: none;
+    &:focus {
+      border: 1px solid  white;
+    }
+    }
+    textarea {
+      max-width: 100%;
+      min-width: 100%;
+      width: 100%;
+      max-height: 100px;
+      min-height: 100px;
+      padding: 7px;
+      outline: none;
+      border-radius: 5px;
+      border: 1px solid rgb(220, 220, 220);
+      &:focus {
+        border: 1px solid  white;
+      }
+    }
+    label {
+      margin-top: 1rem;
+    }
+  }
+  .lay h2 {
+    font-size: 250%; 
+    color: rgb(67, 199, 247); 
+  }
+
+  .sicons {
+    display: flex;
+    gap: 20px; 
+  }
+  .sicons a {
+    color: rgb(67, 199, 247);
+    text-shadow: 3px 3px black;
+    font-size: 26px; 
+    text-decoration: none;
+    padding-left: 1.5%;
+  }
+  .sicons a:hover {
+    color: rgb(255, 255, 255); 
+  }
+  .lay h2 {
+    font-size: 230%;
+    font-weight: 600; 
+    font-family:'Montserrat','Poppins','Poiret One';
+    white-space:nowrap;
+  }
+  .lay {
+    flex: 1; 
+  } */
+
+
+  /* Container for the background image and overlay */
+.back {
+    background-color: rgba(255, 255, 255, 0.5);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url('tct2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    filter: brightness(110%);
+    width: 100%;
+    position: relative;
+    height: 1000px;
+  }
+  
+  /* Overlay effect */
+  .back::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    filter: brightness(70%);
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+  }
+  
+  /* Ensure child elements are above the background and overlay */
+  .back > * {
+    z-index: 2;
+  }
+  
+  /* Contain the overlay content */
+  .contoverlay {
+    background-color: none;
+    padding: 10px;
+  }
+  
+  /* Header text with shadow */
+  .contoverlay h2 {
+    text-shadow: 2px 2px black;
+  }
+  
+  /* Paragraph styling with color and text formatting */
+  .lay p {
+    text-align: justify;
+    color: rgb(250, 254, 254);
+    font-size: 130%;
+    font-weight: 400;
+    line-height: 1.8;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Flex container for responsive layout */
+  .container {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    transform: translateX(10%);
+    padding: 10px;
+  }
+  
+  /* Contact form styling */
+  .Contact {
+    width: 100%;
+    height: 30vh;
+    filter: brightness(50%);
+  }
+  
+  /* Form styling with inputs and textarea */
+  form {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    width: 100%;
+    font-size: 16px;
+  }
+  
+  form input {
+    background-color: black;
+    width: 100%;
+    height: 35px;
+    padding: 7px;
+    outline: none;
+  }
+  
+  form input:focus {
+    border: 1px solid white;
+  }
+  
+  form textarea {
+    max-width: 100%;
+    min-width: 100%;
+    width: 100%;
+    max-height: 100px;
+    min-height: 100px;
+    padding: 7px;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid rgb(220, 220, 220);
+  }
+  
+  form textarea:focus {
+    border: 1px solid white;
+  }
+  
+  form label {
+    margin-top: 1rem;
+  }
+  
+  /* Styling for header text */
+  .lay h2 {
+    font-size: 250%;
+    color: rgb(67, 199, 247);
+  }
+  
+  /* Social icon styling */
+  .sicons {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .sicons a {
+    color: rgb(67, 199, 247);
+    text-shadow: 3px 3px black;
+    font-size: 26px;
+    text-decoration: none;
+    padding-left: 1.5%;
+  }
+  
+  .sicons a:hover {
+    color: rgb(255, 255, 255);
+  }
+  
+  /* Font styling for the header */
+  .lay h2 {
+    font-size: 230%;
+    font-weight: 600;
+    font-family: 'Montserrat', 'Poppins', 'Poiret One';
+    white-space: nowrap;
+  }
+  
+  .lay {
+    flex: 1;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    /* Adjust layout for smaller screens */
+    .back {
+      flex-direction: column;
+      height: auto; /* Allow height to be flexible */
+      padding: 20px; /* Add padding for better spacing */
+    }
+  
+    .container {
+      padding: 5%; /* Add padding for the container */
+      transform: translateX(0); /* Remove translate effect */
+    }
+  
+    /* Adjust font sizes for smaller screens */
+    .lay p {
+      font-size: 110%; /* Smaller font size for readability */
+    }
+  
+    .lay h2 {
+      font-size: 200%; /* Smaller heading size */
+    }
+  
+    .sicons {
+      justify-content: center; /* Center align social icons */
+      gap: 15px;
+    }
+  
+    .sicons a {
+      font-size: 22px; /* Slightly smaller icons for smaller screens */
+    }
+  
+    form {
+      font-size: 14px; /* Adjust form font size for smaller screens */
+    }
+  
+    form input, form textarea {
+      height: 40px; /* Adjust input/textarea height for better fit */
+    }
+  }
+  
+  @media (max-width: 480px) {
+    /* Further reduce font sizes and elements for small screens */
+    .lay p {
+      font-size: 100%;
+    }
+  
+    .lay h2 {
+        margin-top: 10%;
+      font-size: 180%;
+    }
+  
+    .sicons a {
+      font-size: 20px;
+    }
+  
+    form input, form textarea {
+      height: 35px;
+    }
+  }
+  

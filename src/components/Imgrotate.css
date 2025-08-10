@@ -1,0 +1,12 @@
+.image-slider {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+  
+  .rotating-image {
+  width: 100%;
+  height: auto;
+  opacity: 1;
+  transition: opacity 4s ease-in-out;
+}

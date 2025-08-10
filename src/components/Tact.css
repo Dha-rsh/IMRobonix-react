@@ -1,0 +1,565 @@
+.tact {
+
+    font-family:'Montserrat','Poppins','Poiret One';
+    width:100%;
+    display: grid;
+    justify-content: center;
+    align-items:flex-start;
+    height: 300px;
+    
+    
+    transition: transform 0.3s ease, filter 0.3s ease;
+
+}
+
+.tact h2 {
+    padding-top: 15%;
+    padding-bottom: 5%;
+    
+    font-size: 30px;
+    font-weight: 400;
+    text-align: center;
+    font-family:'Montserrat','Poppins','Poiret One';
+    width:180%;
+    margin-left: 15%;
+    filter: brightness(100%);
+
+
+}
+.tact h2 {
+    color:black;
+}
+
+input::placeholder {
+    color: #c9c9c9; 
+    opacity: 1; 
+}
+
+textarea::placeholder {
+    color:  #c9c9c9; 
+    opacity: 1; 
+}
+
+.field {
+    width: 150%;
+    border: 1px solid  rgb(0, 0, 0);
+
+    text-align: center;
+    
+    font-size: 16px;
+    
+    box-sizing: border-box;
+    
+}
+
+.field:focus {
+    border-color: 2px  white;
+    color:#ccc;
+    outline: none;
+}
+.input-box:nth-child(2):focus {
+    border-color: 2px  white;
+    color:#ccc;
+    outline: none;
+
+}
+.input-box.input-box:nth-child(2){
+  color:#ccc;
+}
+.fieldmess:focus {
+    border-color:2px white;
+    outline: none;
+    color:#ccc;
+}
+
+.fieldmess {
+    height: 180px;
+    resize: none;
+    font-size: 15px;
+    color:#ccc;
+    border-color:1px  black;
+    font-family: 'poppins',sans-serif;
+}
+
+button[type="submit"] {
+    width: 10%;
+    padding: 25px;
+    background-color:  rgb(128, 245, 254);
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 400;
+    border: none;
+    border-radius: 0px;
+    cursor: pointer;
+    text-shadow:2px 2px black;
+    font-family: 'poppins',sans-serif;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+textarea[type="area"] {
+    background: black;
+    font-family: 'poppins',sans-serif;
+    font-size: 17px;
+    font-weight: 100;
+    border:1px solid rgb(0, 0, 0);
+    /*transition: border-color 0.3s;*/
+    width: 100%;
+    color:#ccc;
+    
+  }
+
+button[type="submit"]:hover {
+    background-color: black;
+    box-shadow: 0 6px 20px rgba(53, 122, 184, 0.4);
+}
+
+button[type="submit"]:active {
+    background-color: white;
+    color:black;
+}
+
+@media (min-width:579px) and (max-width: 768px) {
+
+
+    .field {
+      background-color: none;
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    button[type="submit"] {
+        padding: 14px;
+        font-size: 16px;
+        margin-left: -300%;
+        z-index:10;
+    }
+}
+@media (max-width: 578px) {
+
+
+  .field {
+    background-color: none;
+      padding: 14px;
+      font-size: 15px;
+  }
+
+  button[type="submit"] {
+      padding: 14px;
+      font-size: 16px;
+      margin-left: -81%;
+  }
+}
+.input-box input, .input-box textarea {
+    width: 100%;
+    padding: 5%;
+    color:#ccc;
+    /*border: 1px solid  gray;*/
+    border-radius: 0px;
+    position: relative;
+    vertical-align: top;
+    
+  }
+  
+
+  
+  .tact button[type="submit"] {
+    
+    background-color:    rgb(67, 199, 247);
+    text-shadow: 2px 2px black;
+    border:1px solid rgb(108, 110, 112);
+    color: #fff;
+    padding: 10px 70px;
+    
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    justify-content: center;
+    display: inline-flex;
+  }
+  
+  
+  .tact button[type="submit"]:hover {
+    background-color:white;
+    color:black;
+    text-shadow: 1px 1px black;
+  }
+
+  .tact {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width: 600px;
+    @media (max-width:1000px) {
+      grid-template-columns: none;
+
+    }
+
+    @media (max-width:750px) {
+      grid-template-columns: none;
+      justify-content: end;
+      position: relative;
+      left: 189px;
+
+    }
+
+    @media (max-width:600px) {
+      grid-template-columns: none;
+        justify-content: center;
+        position: relative;
+        left: 63px;
+        bottom: 90px;    }
+
+  }
+  
+  .input-box {
+    grid-column: span 1;
+    
+  }
+  
+  .input-box:nth-child(5) {
+    grid-column: span 4;
+  }
+ 
+  .input-box:nth-child(6) {
+    display: inline-block;
+    width: 240%; 
+    margin: 10px 0; 
+    padding-bottom: 5px;
+    align-items: left;
+    text-align: left;
+  }
+  .input-box:nth-child(3) {
+    display: inline-block;
+    width: 125%; 
+    margin: 10px 0;
+    padding-left: 140%;
+    margin-top: -21%; 
+    
+    align-items: left;
+    text-align: left;
+  }
+  .input-box:nth-child(5) {
+    display: inline-block;
+    width: 125%; 
+    margin: 10px 0;
+    padding-left: 140%;
+    
+    margin-top: -21%; 
+  }
+  .input-box:nth-child(4) {
+    display: inline-block;
+    width: 125%; 
+    margin: 0;
+    margin-top: 10px; 
+    margin-bottom: 5px;
+  }
+
+  .input-box:nth-child(2) {
+    display: inline-block;
+    width: 125%; 
+    margin: 0;
+    margin-top: 10px; 
+    margin-bottom: 5px;
+  }
+
+
+
+@media (max-width:578px)
+{
+  .input-box:nth-child(3) {
+    display: inline-block;
+    width: 85%; 
+    margin: 10px 0;
+    padding-left: 140%;
+    margin-top: -23%; 
+    margin-left:-120%;
+    align-items: left;
+    text-align: left;
+  }
+  .input-box:nth-child(5) {
+    display: inline-block;
+    width: 85%; 
+    margin: 10px 0;
+    padding-left: 140%;
+    margin-left:-120%;
+    
+    margin-top: -23%; 
+  }
+  .input-box:nth-child(4) {
+    display: inline-block;
+    width: 85%; 
+    margin: 0;
+    margin-left:-80%;
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+  .input-box:nth-child(2) {
+    
+    display: inline-block;
+    width: 85%;
+    margin-left:-80%;
+    margin-top: 10px; 
+    margin-bottom: 5px;
+  }
+  .input-box:nth-child(6) {
+    display: inline-block;
+    width: 168%; 
+    margin: 10px 0; 
+    margin-left:-80%;
+    padding-bottom: 5px;
+    align-items: left;
+    text-align: left;
+  }
+}
+ 
+
+@media (min-width:579px) and (max-width:768px)
+{
+  .input-box:nth-child(3) {
+    display: inline-block;
+    width: 150%; 
+    margin: 10px 0;
+    padding-left: 140%;
+    margin-top: -23%; 
+    margin-left:-260%;
+    
+    align-items: left;
+    text-align: left;
+  }
+  .input-box:nth-child(5) {
+    display: inline-block;
+    width: 150%; 
+    margin: 10px 0;
+    padding-left: 140%;
+    margin-left:-260%;
+    
+    margin-top: -23%; 
+  }
+  .input-box:nth-child(4) {
+    display: inline-block;
+    width: 150%; 
+    margin: 0;
+    margin-left:-300%;
+    
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+  .input-box:nth-child(2) {
+    
+    display: inline-block;
+    width: 150%; 
+    margin-left:-300%;
+    
+    margin-bottom: 5px;
+    
+  }
+  .input-box:nth-child(6) {
+    display: inline-block;
+    width: 300%; 
+    margin: 10px 0; 
+    margin-left:-300%;
+    padding-bottom: 5px;
+    align-items: left;
+    text-align: left;
+  }
+} 
+
+
+@media (min-width:769px) and (max-width:992px)
+{
+  .input-box:nth-child(3) {
+    display: inline-block;
+    width: 120%; 
+    margin: 10px 0;
+    padding-left: 140%;
+    margin-top: -23%; 
+    margin-left:-85%;
+    
+    align-items: left;
+    text-align: left;
+    transform: translateY(-400%);
+  }
+  .input-box:nth-child(5) {
+    display: inline-block;
+    width: 120%; 
+    margin: 10px 0;
+    padding-left: 140%;
+    margin-left:-85%;
+    
+    margin-top: -23%; 
+    transform: translateY(-400%);
+  }
+  .input-box:nth-child(4) {
+    display: inline-block;
+    width: 120%; 
+    margin: 0;
+    margin-left:-85%;
+    
+    margin-top: 10px;
+    margin-bottom: 5px;
+    transform: translateY(-400%);
+  }
+  .input-box:nth-child(2) {
+    
+    display: inline-block;
+    width: 120%; 
+    margin-left:-85%;
+    
+    margin-bottom: 5px;
+    transform: translateY(-400%);
+  }
+  .input-box:nth-child(6) {
+    display: inline-block;
+    width: 235%; 
+    margin: 10px 0; 
+    margin-left:-85%;
+    padding-bottom: 5px;
+    align-items: left;
+    text-align: left;
+    transform: translateY(-90%);
+  }
+} 
+
+/* @media (min-width:1025px) and (max-width:1200px)
+{
+  .input-box:nth-child(3) {
+    display: inline-block;
+    width: 120%; 
+    margin: 10px 0;
+    padding-left: 140%;
+    margin-top: -23%; 
+    margin-left:-85%;
+    
+    align-items: left;
+    text-align: left;
+    transform: translateY(-200%);
+  }
+  .input-box:nth-child(5) {
+    display: inline-block;
+    width: 120%; 
+    margin: 10px 0;
+    padding-left: 140%;
+    margin-left:-85%;
+    
+    margin-top: -23%; 
+    transform: translateY(-400%);
+  }
+  .input-box:nth-child(4) {
+    display: inline-block;
+    width: 120%; 
+    margin: 0;
+    margin-left:-85%;
+    
+    margin-top: 10px;
+    margin-bottom: 5px;
+    transform: translateY(-400%);
+  }
+  .input-box:nth-child(2) {
+    
+    display: inline-block;
+    width: 120%; 
+    margin-left:-85%;
+    
+    margin-top: -450px; 
+    margin-bottom: 5px;
+    transform: translateY(-400%);
+  }
+  .input-box:nth-child(6) {
+    display: inline-block;
+    width: 235%; 
+    margin: 10px 0; 
+    margin-left:-85%;
+    padding-bottom: 5px;
+    align-items: left;
+    text-align: left;
+    transform: translateY(-90%);
+  }
+}  */
+
+@media (min-width:1025px) and (max-width:1200px)
+{
+  .input-box:nth-child(6) 
+  {
+    margin-left:-30%;
+    transform: translateY(80%);
+    width: 200%;
+  }
+  .input-box:nth-child(2) {
+    width: 100%;
+    transform: translateY(340%);
+    margin-left: -30%;
+  }
+  .input-box:nth-child(4) {
+    width: 100%;
+    transform: translateY(335%);
+    margin-left: -30%;
+  }
+  .input-box:nth-child(3) {
+    width: 100%;
+    transform: translateY(330%);
+    margin-left: -50%;
+  }
+  .input-box:nth-child(5) {
+    width: 100%;
+    transform: translateY(330%);
+    margin-left: -50%;
+  }
+}
+@media (min-width: 579px) and (max-width:768px) {
+
+
+  .field {
+    background-color: none;
+      padding: 14px;
+      font-size: 15px;
+  }
+
+  button[type="submit"] {
+      padding: 14px;
+      font-size: 16px;
+  }
+}
+
+@media (min-width: 769px) and (max-width:992px) {
+
+
+  .field {
+    background-color: none;
+      padding: 14px;
+      font-size: 15px;
+  }
+
+  button[type="submit"] {
+      padding: 14px;
+      font-size: 16px;
+      margin-left: -85%;
+      margin-top: -65%;
+  }
+}
+
+
+@media (min-width: 1025px) and (max-width:1200px) {
+  .tact {
+      padding: 30px;
+      background-color: none;
+      margin-left: 30%;
+  }
+
+  .field {
+    background-color: none;
+      padding: 14px;
+      font-size: 15px;
+  }
+
+  button[type="submit"] {
+      padding: 14px;
+      font-size: 16px;
+      margin-left: -30%;
+      margin-top: 65%;
+  }
+}
+@media (min-width:1201px) and (max-width:1440px)
+{
+  .tact {
+    margin-left: 5%;
+  }
+}

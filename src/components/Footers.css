@@ -1,0 +1,124 @@
+/* General footer styles */
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: white;
+    color: #000000;
+    padding: 20px 10%;
+    font-family: Arial, sans-serif;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 20px;
+    min-width: 250px;
+}
+
+.footer-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #000000;
+}
+
+.footer-section p, .footer-section ul {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #000000;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    color: #000000;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+.footer-section ul li a {
+    color: #000000;
+    text-decoration: none;
+    justify-content: left;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.flink h2, .fcont h2 {
+    text-align: left;
+}
+.flink ul li {
+    text-align: left;
+    justify-content:center;
+}
+
+.fcont ul li {
+    text-align: left;
+    justify-content:center;
+}
+
+/* Social Icons */
+.social-ficons a {
+    margin-right: 15px;
+    color: #000000;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+    text-align: left;
+    justify-content: left;
+}
+
+.social-ficons a:hover {
+    color: #00ccff;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    text-align: center;
+    padding: 15px 0;
+    
+    color: #000000;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .footer-section {
+        margin-bottom: 30px;
+    }
+
+    .footer-section ul li {
+        text-align: center;
+    }
+
+    .social-ficons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-section h2 {
+        font-size: 1.3rem;
+    }
+
+    .footer-section p, .footer-section ul {
+        font-size: 0.9rem;
+    }
+
+    .social-ficons a {
+        font-size: 1.2rem;
+    }
+
+    .footer-bottom {
+        font-size: 0.8rem;
+    }
+}

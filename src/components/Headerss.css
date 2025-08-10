@@ -1,0 +1,146 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar.sticky {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    width: 120px;
+    cursor: pointer;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    /* color: #5f5d5d; */
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    /* color: #000000; */
+    background-color: none;
+}
+
+.dd {
+    position: relative;
+}
+
+.ddc {
+    display: none;
+    position: absolute;
+    background: white;
+    /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
+    padding: 10px;
+   border-radius: 5px;
+}
+
+.dd:hover .ddc {
+    display: block;
+}
+
+.social-icons {
+    display: flex;
+    gap: 30px;
+    margin-top: -10px;
+
+}
+
+.social-icons a {
+    color: #000000;
+    width: 40px;
+    height: 40px;
+    transition: color 0.3s;
+    border-radius: 50%; 
+    align-items: center;
+    justify-content: center;
+    display: inline-flex;
+    background-color: rgba(0, 0, 0, 0.1);
+
+}
+
+.social-icons a:hover {
+    color: #007bff;
+}
+
+.icon {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+@media (max-width:1024px)
+{
+    .social-icons {
+        display:none;
+    }
+    .menu {
+        gap:10px;
+    }
+    .menu a {
+        font-size:14px;
+    }
+}
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background: white;
+        width: 100%;
+        padding: 10px;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .icon {
+        display: block;
+        margin-left: 5%;
+       
+    }
+    .social-icons {
+        transform: translateX(15%);
+    }
+}
+@media (max-width: 480px) 
+{
+    .navbar {
+        padding: 10px;
+    }
+    .logo {
+        width: 80px;
+    }
+    .menu {
+        top: 50px;
+    }
+    .menu a {
+        font-size: 14px;
+        padding: 8px 0;
+    }
+    .social-icons a {
+        font-size: 16px;
+    }
+    .social-icons {
+        align-items: right;
+    }
+}

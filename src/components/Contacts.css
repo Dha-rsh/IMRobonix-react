@@ -1,0 +1,219 @@
+.googlemap iframe {
+    overflow-clip-margin: content-box !important;
+    border-width: 2px;
+    border-style: inset;
+    border-color: black;
+    border-image: initial;
+    width: 100%;
+    max-width: 100%; /* Ensures the iframe does not exceed the parent container width */
+    height: 350px; /* Default height */
+    border-radius: 8px; /* Optional: Rounded corners for a modern look */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: Add shadow for depth */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .googlemap iframe {
+        height: 250px; /* Reduce height for smaller devices */
+        border-width: 1px; /* Adjust border for smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .googlemap iframe {
+        height: 200px; /* Further reduce height for very small screens */
+    }
+}
+
+
+.get-container {
+    display: flex;
+    background-image: url('get6.png');
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    filter: brightness(90%);
+  }
+  
+  .get-content {
+    padding-top: 2%;
+    padding-bottom: 2%;
+    background: rgba(0, 0, 0, 0.4);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px; /* Increased gap for better spacing */
+    max-width: 1200px;
+    text-align: center;
+    color: black;
+  }
+  
+  .get-content:hover {
+    transform: scale(1); /* Optional: Keep transform only if needed */
+  }
+  
+  .get-content h1 {
+    grid-column: span 3;
+    font-size: 36px;
+    margin-bottom: 10px;
+    margin-top: 0;
+    /* font-family: 'Montserrat', 'Poppins', 'Poiret One'; */
+    color: white;
+    padding-left: 10%; /* Adjusted padding for responsiveness */
+    padding-right: 10%;
+    
+  }
+  
+  .get-content .one h1 i {
+    margin-right: 10px;
+    color: rgb(60, 212, 235);
+    text-shadow: 2px 2px rgb(19, 19, 19);
+  }
+  
+  .get-content .one {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+    padding: 20px;
+    border-radius: 8px; /* Optional: Add rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: Add shadow for depth */
+  }
+  
+  .get-content .one h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: black;
+    padding-right: 10%; /* Adjusted padding for responsiveness */
+    /* text-shadow: 1px 1px rgb(102, 105, 105); */
+    
+  }
+  
+  .get-content .one ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .get-content .one ul p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    color: black;
+    line-height: 1.5;
+    margin: 10px 0;
+    text-align: center;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    .get-content {
+      grid-template-columns: repeat(3, 1fr); /* 2 columns for medium screens */
+      gap: 15px; /* Adjusted gap */
+    }
+  
+    .get-content h1 {
+      font-size: 32px;
+      padding-left: 5%; /* Adjust padding */
+      padding-right: 5%;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .get-content {
+      grid-template-columns: repeat(3, 1fr); /* Single column for smaller screens */
+      gap: 10px; /* Smaller gap for compact design */
+    }
+  
+    .get-content h1 {
+      font-size: 28px;
+      padding-left: 2%;
+      padding-right: 2%;
+    }
+  
+    .get-content .one h1 {
+      font-size: 24px; /* Adjust header font size */
+    }
+  
+    .get-container {
+      padding: 30px 10px; /* Reduced padding for smaller devices */
+    }
+
+    .get-content .one ul p {
+      font-size: 16px;
+    }
+  }
+  
+  /* @media (max-width: 480px) {
+    .get-container {
+        display: block; 
+        padding: 20px; 
+    }
+
+    .get-content {
+        display: block; 
+        text-align: center; 
+    }
+
+    .get-content h1 {
+        font-size: 1.2em; 
+        margin-bottom: 15px; 
+    }
+
+    
+
+    .get-content .one {
+        margin-bottom: 20px; 
+        padding: 10px; 
+        background-color: rgba(0, 0, 0, 0.3); 
+        box-shadow: 0 2px 2px white; 
+        border-radius: 8px; 
+        width: 90%; 
+        margin: 0 auto 20px auto;
+    }
+
+    .get-content ul p {
+        font-size: 110%;
+        line-height: 1.5;
+        color: white; 
+        margin: 5px 0;
+    }
+} */
+
+@media (max-width: 480px) {
+    .get-container {
+      max-width: 600px;
+      display:block;
+    }
+    .get-content {
+      /* display:grid; */
+      display:block;
+      grid-template-columns: 1fr; 
+      padding: 15px; /* Reduced padding on small screens */
+    }
+  
+    .get-content h1 {
+      font-size: 28px; /* Smaller heading size on 480px screens */
+      padding-left: 5%; /* Adjusted padding for smaller screens */
+      padding-right: 5%;
+    }
+  
+    .get-content .one {
+      margin-bottom: 15px; /* Space between stacked boxes */
+      padding: 10px; /* Reduce padding on mobile */
+    }
+  
+    .get-content .one h1 {
+      font-size: 20px; /* Adjust font size for mobile */
+      padding-right: 5%;
+    }
+  
+    .get-content .one ul p {
+      font-size: 14px; /* Smaller text for mobile */
+    }
+  }
+
+
+
+/*------------*/

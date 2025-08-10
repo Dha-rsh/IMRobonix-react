@@ -1,0 +1,230 @@
+/* General Styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    /* color: black; */
+    padding: 15px 20px;
+    width: 100%;
+    position: relative;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo */
+.logo {
+    height: 60px;
+    cursor: pointer;
+}
+
+/* Menu Container */
+.menusitem {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.menu a {
+    text-decoration: none;
+    /* color: rgb(101, 100, 100); */
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    padding: 10px 15px;
+}
+
+.menu a:hover {
+    
+    color: rgb(101, 100, 100);
+    
+}
+
+/* Dropdown */
+.dd {
+    position: relative;
+}
+
+.dd .arrow {
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.ddc {
+    display: none;
+    position: absolute;
+    /* background: white; */
+    background-color:white;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    min-width: 180px;
+    top: 100%;
+    left: 0;
+    
+}
+
+.ddc a {
+    display: block;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.ddc a:hover {
+    background-color: black;
+    color:white;
+   
+}
+
+.dd:hover .ddc {
+    display: block;
+}
+
+/* Social Icons */
+/* .social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons a {
+    color: #0077b5;
+    font-size: 26px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    
+}
+
+.social-icons a:hover {
+    color: #007bff;
+} */
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    gap: 15px; /* Reduced gap */
+    align-items: center;
+    position: absolute;
+    right: 6%; /* Adjusted from 3% to 6% to push left */
+    top: 38px;
+}
+
+.social-icons a {
+    color: #0077b5;
+    font-size: 26px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #007bff;
+}
+
+/* Responsive Fix */
+@media screen and (max-width: 1024px) {
+    .social-icons {
+        right: 5%; /* Slightly more left for tablets */
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .social-icons {
+        right: auto; /* Remove fixed positioning */
+        left: 20px; /* Push it to the left */
+    }
+}
+
+
+/* Mobile Responsive */
+.toggle-btn {
+    display: none;
+    font-size: 100px;
+    cursor: pointer;
+}
+
+/* Large screens (Desktop) */
+@media screen and (min-width: 769px) {
+    .menu {
+        display: flex;
+    }
+
+    .toggle-btn {
+        display: none;
+    }
+}
+
+/* Tablets & Mobile */
+@media screen and (max-width: 768px) {
+    .menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+        padding: 10px 0;
+        text-align: center;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .menu a {
+        font-size: 16px;
+        padding: 15px;
+        width: 100%;
+    }
+
+    .ddc {
+        position: static;
+        display: none;
+        background: none;
+    }
+    .ddc a {
+        font-size: 16px;
+    }
+
+    .dd:hover .ddc {
+        display: block;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        padding-top: 10px;
+    }
+
+    .toggle-btn {
+        display: block;
+    }
+}
+
+/* Small screens (Phones) */
+@media screen and (max-width: 480px) {
+    .logo {
+        height: 50px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+    .toggle-btn {
+        transform: translateX(-30%);
+    }
+    .ddc a {
+        font-size: 14px;
+    }
+}

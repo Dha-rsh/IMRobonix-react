@@ -1,0 +1,73 @@
+/* Apply styles only for mobile devices */
+
+
+@media (min-width:480px)
+{
+    .mob{
+    display:none;
+    }
+}
+@media (max-width: 480px) {
+    /* .mob {
+      width: 100%;
+      height: 80vh;
+      position: relative;
+      overflow-x: hidden;
+    }
+  
+    .image {
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      transition: opacity 0.6s ease-in-out;
+    }
+  
+    .second {
+      opacity: 0;
+    }
+  
+    .show {
+      opacity: 1 !important;
+    }
+  
+    .hide {
+      opacity: 0 !important;
+    } */
+
+    .mob {
+        width:100%;
+        background-color: black;
+    }
+    .mob h2 {
+        text-align: left;
+        padding-left: 10%;
+        font-size: 22px;
+        color:rgb(255, 255, 255);
+    }
+    .mob a {
+        text-decoration: none;
+    }
+    .arrow-icon {
+        font-size: 20px; /* Adjust size */
+        color: white;
+        margin-top: 5%;
+      }
+      .link-container {
+        position: relative;
+        display:inline;
+        
+      }
+      .sur , .cheri {
+        margin-top: 25px;
+        
+        
+      }
+      /* .cheri {
+        margin-bottom: 25px;
+      } */
+  }
+
+  

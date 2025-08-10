@@ -1,0 +1,80 @@
+.cto-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px; /* Add some margin around the container */
+    position: relative;
+  }
+  
+  .biyy {
+    width: 250px; /* Image width */
+    height: 250px; /* Image height */
+    border-radius: 50%; /* Circular image */
+    object-fit: cover; /* Ensures image fits nicely */
+    margin-right: 20px; /* Space between image and content */
+    position: relative;
+  }
+  
+  .ilinkedin-link {
+    position: absolute;
+    bottom: -15px; /* Position the LinkedIn icon below the image */
+    left: 50%;
+    transform: translateX(-50%); /* Centers the icon */
+    background: #0077b5; /* LinkedIn blue */
+    color: white;
+    font-size: 1.5rem;
+    border-radius: 50%; /* Circular icon */
+    padding: 10px;
+    transition: transform 0.3s ease, background 0.3s ease;
+  }
+  
+  .ilinkedin-link:hover {
+    transform: translateX(-50%) scale(1.1); /* Zoom effect on hover */
+    background: #005582; /* Darker LinkedIn blue on hover */
+  }
+  
+  .cto-content {
+    max-width: 500px; /* Limit the width of the content */
+  }
+  
+  .cto-content h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 10px 0;
+  }
+  
+  .cto-content h2 {
+    font-size: 1.4rem;
+    color: #555;
+    margin: 5px 0;
+  }
+  
+  .cto-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #333;
+  }
+  
+  @media (max-width: 768px) {
+    .cto-container {
+      flex-direction: column; /* Stack image and content vertically on smaller screens */
+      align-items: center;
+    }
+  
+    .biyy {
+      margin-bottom: 15px; /* Space between image and LinkedIn icon */
+    }
+  
+    .cto-content h1 {
+      font-size: 1.5rem; /* Adjust font size for small screens */
+    }
+  
+    .cto-content h2 {
+      font-size: 1.2rem;
+    }
+  
+    .cto-content p {
+      font-size: 0.95rem;
+    }
+  }
+  

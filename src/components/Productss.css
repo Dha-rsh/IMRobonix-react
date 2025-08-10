@@ -1,0 +1,279 @@
+@import "~slick-carousel/slick/slick.css";
+@import "~slick-carousel/slick/slick-theme.css";
+
+
+
+
+.Container, .cheri-Container {
+    
+    position: relative;
+    text-align: center;
+    font-family: "DM Serif Display", serif;
+  }
+
+  img.Surgikot2, img.Cheribot {
+    width: 100%;
+    height: 90vh;
+    object-fit: cover;
+  }
+
+  @media (max-width:480px)
+  {
+    img.Surgikot2, img.Cheribot {
+      width: 100%;
+      height: auto;
+      display:none;
+    }
+  }
+  
+  button.overl, button.over {
+    border-radius: 10px;
+    position: absolute;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 2px 2px black;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 160%;
+    font-weight: 500;
+    font-family: 'Montserrat', 'Poppins', 'Poiret One';
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  button.overl:hover, button.over:hover {
+    background-color: black;
+    color: black;
+  }
+  
+  button.overl a, button.over a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  
+  
+  /* Slick Carousel Styling */
+  .slick-prev, .slick-next {
+    z-index: 1;
+    color: white;
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  
+  .slick-prev {
+    left: 10px;
+  }
+  
+  .slick-next {
+    right: 10px;
+  }
+  
+  .slick-prev::before, .slick-next::before {
+    font-size: 35px;
+    color: white;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    img.Surgikot2, img.Cheribot {
+      height: 75vh;
+    }
+  
+    button.overl, button.over {
+      font-size: 140%;
+      padding: 8px;
+    }
+  
+    
+  }
+  
+  @media (max-width: 768px) {
+    img.Surgikot2, img.Cheribot {
+      height: 60vh;
+    }
+  
+    button.overl, button.over {
+      font-size: 100%;
+      top:90%;
+      
+    }
+  
+    
+  
+    .slick-prev, .slick-next {
+      width: 30px;
+      height: 30px;
+    }
+  
+    .slick-prev::before, .slick-next::before {
+      font-size: 28px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    img.Surgikot2, img.Cheribot {
+      height: 10vh;
+      display:none;
+    }
+  
+    button.overl, button.over {
+      font-size: 90%;
+      margin-top: 15%;
+      display:none;
+
+    }
+  
+    
+  
+    .slick-prev, .slick-next {
+      width: 25px;
+      height: 25px;
+      display:none;
+    }
+  
+    .slick-prev::before, .slick-next::before {
+      font-size: 20px;
+      display:none;
+    }
+
+    .Container img, .cheri-Container img {
+      width: 100%;
+      max-width: 100%;
+      display:none;
+    }
+  }
+  
+
+
+  /* Text Styling */
+.Container h1,
+.cheri-Container h1 {
+  position: absolute;
+  top: 75%; /* Adjust for better alignment */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 28px;
+  font-family: 'Montserrat', 'Poppins', 'Poiret One';
+  color: white;
+  text-shadow: 1px 1px rgb(0, 0, 0);
+  font-weight: 500;
+  text-align: center;
+  white-space: normal; /* Allow text wrapping */
+  width: 80%; /* Restrict width for smaller screens */
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .Container h1,
+  .cheri-Container h1 {
+    font-size: 18px;
+    top: 78%; /* Adjust position */
+  }
+}
+
+@media (max-width: 768px) {
+  .Container h1,
+  .cheri-Container h1 {
+    line-height: 1.2;
+    font-size: 14px;
+    top: 80%; /* Adjust position for smaller screens */
+  }
+}
+
+
+
+
+
+@media (max-width:480px)
+{
+  /* .Container img,
+  .cheri-Container img {
+    display:block;
+  } */
+
+  img.Surgikot2, img.Cheribot {
+    height: 10vh;
+    display:none;
+  }
+  .Container h1,
+  .cheri-Container h1 {
+    line-height: 1;
+    display:none;
+    
+    font-size: 12px;
+    top: 85%; /* Push text down for very small screens */
+    width: 90%; /* Further restrict width */
+  }
+
+}
+
+
+
+@media (max-width: 480px) {
+  .Container img,
+  .cheri-Container img {
+    /* display: block; */
+    width: 100%;
+    height: auto;
+    display:none;
+
+  }
+
+  img.Surgikot2, img.Cheribot {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display:none;
+  }
+
+  .Container h1,
+  .cheri-Container h1 {
+    font-size: 14px;
+    top: 85%;
+    width: 90%;
+    text-align: center;
+    display:none;
+  }
+
+  button.overl, button.over {
+    display: block;  /* Ensure buttons appear */
+    font-size: 12px;
+    padding: 8px;
+    display:none;
+  }
+}
+
+@media (max-width:480px)
+{
+  .prodbody {
+    background-color: black;
+    
+  }
+  .prodbody h1 {
+    color:white;
+    
+  }
+} 
+
+
+@media (min-width:480px)
+{
+
+
+.mob img {
+  display:none;
+}
+}
+@media(max-width:480px)
+{
+  .mob {
+    width: 100%;
+  }
+}
